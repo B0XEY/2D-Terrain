@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15f1bea84ba34bc789eaed4db8bc5008, type: 3}
+  m_Name: Serenity
+  m_EditorClassIdentifier: 
+  noiseScale: 105
+  octaves: 4
+  persistance: 0.379
+  lacunarity: 2.48
+  offset: {x: 0, y: 0}
+  heightMultiplier: 35
+  heightCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.0031929016
+      value: 0.014160156
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.32486066
+      value: 0.07430293
+      inSlope: 0.06338316
+      outSlope: 0.06338316
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.13021663
+      outWeight: 0.1754786
+    - serializedVersion: 3
+      time: 0.5323481
+      value: 0.28445062
+      inSlope: 0.08425558
+      outSlope: 0.08425558
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.20797722
+      outWeight: 0.08427778
+    - serializedVersion: 3
+      time: 0.8964334
+      value: 0.38963437
+      inSlope: 0.010863924
+      outSlope: 0.010863924
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.21379869
+    - serializedVersion: 3
+      time: 0.9909609
+      value: 0.58623534
+      inSlope: 0.024036758
+      outSlope: 0.024036758
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.5570292
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  difficulty: 2
+  waterAmount: {x: 100, y: 175}
+  maxResourceNodes: 15
+  resourceNodeSpawnChance: 0.5
+  resources:
+  - {fileID: 6111049193416129586, guid: 82969bd089d09f74f9540f9cc29a8722, type: 3}
+  - {fileID: 7815981014122861825, guid: 98f2dd87fa97e144b8afb0df43a19500, type: 3}
+  - {fileID: 2297807007057308557, guid: 1fe570f163d4c1d45abe9aa570c81c9f, type: 3}
+  daySettings:
+    timeLength: 300
+    windAmount: {x: 0.71873814, y: 1}
+  nightSettings:
+    timeLength: 350
+    windAmount: {x: 0, y: 0.23983277}
+  worldMaterial: {fileID: 2100000, guid: 8e8d75a097dc0ae45823377e6c3c4c80, type: 2}
+  foliageObjects: []

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15f1bea84ba34bc789eaed4db8bc5008, type: 3}
+  m_Name: Elysia
+  m_EditorClassIdentifier: 
+  noiseScale: 75
+  octaves: 3
+  persistance: 0.364
+  lacunarity: 2.22
+  offset: {x: 0, y: 0}
+  heightMultiplier: 35
+  heightCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: -0.001964569
+      value: 0.9949341
+      inSlope: 0.045674037
+      outSlope: 0.045674037
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.048418418
+    - serializedVersion: 3
+      time: 0.99365234
+      value: 0.056354523
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  difficulty: 3
+  waterAmount: {x: 25, y: 75}
+  maxResourceNodes: 10
+  resourceNodeSpawnChance: 0.75
+  resources:
+  - {fileID: 6111049193416129586, guid: 82969bd089d09f74f9540f9cc29a8722, type: 3}
+  - {fileID: 7815981014122861825, guid: 98f2dd87fa97e144b8afb0df43a19500, type: 3}
+  - {fileID: 2297807007057308557, guid: 1fe570f163d4c1d45abe9aa570c81c9f, type: 3}
+  daySettings:
+    timeLength: 550
+    windAmount: {x: 0.1372102, y: 0.4336754}
+  nightSettings:
+    timeLength: 325
+    windAmount: {x: 0, y: 0.22082861}
+  worldMaterial: {fileID: 2100000, guid: 589a57db95a476a4086360e040dfe0d6, type: 2}
+  foliageObjects: []

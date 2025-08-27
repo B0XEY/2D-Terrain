@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15f1bea84ba34bc789eaed4db8bc5008, type: 3}
+  m_Name: Nereus
+  m_EditorClassIdentifier: 
+  noiseScale: 65
+  octaves: 4
+  persistance: 0.314
+  lacunarity: 3.23
+  offset: {x: 8.51, y: -20.35}
+  heightMultiplier: 30
+  heightCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.0009809192
+      value: 0.17906834
+      inSlope: -1.1305648
+      outSlope: -1.1305648
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 1
+    - serializedVersion: 3
+      time: 0.03542955
+      value: 0.1781297
+      inSlope: 0.86615574
+      outSlope: 0.86615574
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.0629723
+      value: 0.2173448
+      inSlope: 0.08833384
+      outSlope: 0.08833384
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 1
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.1686416
+      value: 0.2076836
+      inSlope: 0.11651501
+      outSlope: 0.11651501
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.22448139
+      value: 0.22107294
+      inSlope: 0.14222029
+      outSlope: 0.14222029
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.13912678
+    - serializedVersion: 3
+      time: 0.28288049
+      value: 0.4073174
+      inSlope: -1.2503757
+      outSlope: -1.2503757
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.28955504
+    - serializedVersion: 3
+      time: 0.49064338
+      value: 0.281192
+      inSlope: 0.05481741
+      outSlope: 0.05481741
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.77011347
+      value: 0.693627
+      inSlope: 3.075458
+      outSlope: 3.075458
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8462476
+      value: 0.9755829
+      inSlope: 0.6183451
+      outSlope: 0.6183451
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.5827464
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1.0630604
+      value: 0.98289883
+      inSlope: 0.21848139
+      outSlope: 0.21848139
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.15673928
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  difficulty: 1
+  waterAmount: {x: 125, y: 200}
+  maxResourceNodes: 11
+  resourceNodeSpawnChance: 0.845
+  resources:
+  - {fileID: 6111049193416129586, guid: 82969bd089d09f74f9540f9cc29a8722, type: 3}
+  - {fileID: 7815981014122861825, guid: 98f2dd87fa97e144b8afb0df43a19500, type: 3}
+  - {fileID: 2297807007057308557, guid: 1fe570f163d4c1d45abe9aa570c81c9f, type: 3}
+  daySettings:
+    timeLength: 350
+    windAmount: {x: 0.33865452, y: 0.88977575}
+  nightSettings:
+    timeLength: 500
+    windAmount: {x: 0.030786796, y: 0.41847208}
+  worldMaterial: {fileID: 2100000, guid: ed6fb0c695b3bb84bbc5bd8dc8dad7af, type: 2}
+  foliageAmount: 0
+  foliageObjects: []
